@@ -8,13 +8,13 @@
 }:
 maven.buildMavenPackage rec {
   pname = "cobol-ls";
-  version = "2.5.2";
+  version = "2.6.0";
 
   src = fetchFromGitHub {
     owner = "eclipse-che4z";
     repo = "che-che4z-lsp-for-cobol";
     rev = version;
-    hash = "sha256-r3YloSy3jYBDbrDmraaCVG3iZmUtIotlUPEqxP33i7U=";
+    hash = "sha256-rQ7KdqT1+KxJXl27NsxHWx+zvNj+LJhL/CXSq/N0NDw=";
   };
   nativeBuildInputs = [ makeWrapper ];
 
