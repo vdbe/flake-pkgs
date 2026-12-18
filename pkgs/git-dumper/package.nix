@@ -7,14 +7,14 @@
 }:
 python3Packages.buildPythonApplication rec {
   pname = "git-dumper";
-  version = "1.0.10";
+  version = "1.0.11";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "arthaud";
     repo = "git-dumper";
     rev = version;
-    hash = "sha256-HcDvTicoworP7EUDmtQsS09Lfj6v1OBbZoDO76mmURM=";
+    hash = "sha256-MVNIHwCDQe3GSitOfYmQ63FiQldjZ0/JgG2Ka/43H2s=";
   };
 
   build-system = [ python3Packages.setuptools ];
